@@ -12,7 +12,7 @@ function addCalendarInput(url = "", color = "#007BFF") {
   const urlInput = document.createElement("input");
   urlInput.type = "text";
   urlInput.name = "calendarURLs[]";
-  urlInput.placeholder = "Calendar URL";
+  urlInput.placeholder = "Calendar ID";
   urlInput.classList.add("calendar-url");
   urlInput.required = true;
   urlInput.value = url;

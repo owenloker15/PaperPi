@@ -21,7 +21,6 @@ class Playlist:
     def get_plugin_refresh_timing(self, plugin_id):
         if plugin_id in self.refresh_settings:
             return self.refresh_settings[plugin_id]
-        print(f"No refresh settings found for {plugin_id}")
         return {}
 
     def set_plugin_schedule(self, plugin_id, schedule_settings):
@@ -30,7 +29,6 @@ class Playlist:
     def get_plugin_schedule(self, plugin_id):
         if plugin_id in self.plugin_schedule:
             return self.plugin_schedule[plugin_id]
-        print(f"No schedule found for {plugin_id}")
         return {}
 
     def get_all_plugin_schedules(self):

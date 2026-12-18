@@ -11,7 +11,5 @@ class MockDisplay(IDisplay):
 
     def upload_image(self, img):
         with mutex:
-            print("Showing image!")
             img.show()
-            print("Image shown!")
 
